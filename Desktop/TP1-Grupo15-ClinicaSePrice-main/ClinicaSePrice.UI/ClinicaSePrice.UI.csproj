@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ClinicaSePrice.UI</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ClinicaSePrice.Entidades\ClinicaSePrice.Entidades.csproj" />
+    <ProjectReference Include="..\ClinicaSePrice.DAL\ClinicaSePrice.DAL.csproj" />
+    <ProjectReference Include="..\ClinicaSePrice.Servicios\ClinicaSePrice.Servicios.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\docs\img\logo.png" Link="Assets\logo.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,24 @@
+Usuarios seed para probar el login (ya hasheados con SHA256):
+
+superadmin / super123  → ve TODOS los módulos (para la demo)
+admin      / admin123  → menú de ADMINISTRATIVO
+mgomez     / recep123  → menú de RECEPCIONISTA
+
+Médicos (todos password medico123):
+cperez     → MÉDICO - Clínica Médica
+lfernandez → MÉDICO - Cardiología
+dromero    → MÉDICO - Pediatría
+msosa      → MÉDICO - Traumatología
+pdiaz      → MÉDICO - Ginecología
+
+sluna / tecnico123 → TECNICO (atención de estudios)
+
+Pacientes de prueba:
+DNI 35000333 - Juan González  (OSDE, con 2 atenciones en su HC)
+DNI 33444555 - Ana Martínez   (Swiss Medical, 1 atención de cardiología)
+DNI 29888777 - Pedro Sánchez  (particular, sin obra social)
+DNI 41222333 - Lucía Romero   (PAMI)
+
+Agendas ya cargadas:
+- Carlos Pérez (Clínica Médica): Lun/Mié/Vie 08:00-12:00, turnos de 20 min
+- Laura Fernández (Cardiología): Mar/Jue 14:00-18:00, turnos de 30 min

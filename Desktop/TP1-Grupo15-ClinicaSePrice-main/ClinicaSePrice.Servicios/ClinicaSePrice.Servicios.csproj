@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ClinicaSePrice.Servicios</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ClinicaSePrice.Entidades\ClinicaSePrice.Entidades.csproj" />
+    <ProjectReference Include="..\ClinicaSePrice.DAL\ClinicaSePrice.DAL.csproj" />
+  </ItemGroup>
+
+</Project>
